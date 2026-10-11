@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WritingDen — A Cozy Space for Your Stories</title>
+    <meta name="description"
+        content="A native Mac writing app to organize your books, chapters, characters, and ideas.">
+
+    <link href="./dist/output.css" rel="stylesheet">
+        <link rel="icon" type="image/png" href="./public/images/wd-app-icon.png" />
+</head>
+ 
+<body class="bg-gray-50 text-gray-800 antialiased min-h-screen flex flex-col">
+    <header class="border-b border-gray-200 bg-white sticky top-0 z-30 shadow-md">
+        <nav class="mx-auto flex max-w-6xl items-center justify-between px-6 py-3">
+            <a href="./index.html" class="flex items-center gap-2 text-xl font-semibold tracking-tight">
+                <img src="./public/images/wd-app-icon.png" alt="WritingDen app icon" class="h-12 w-12" />
+                <p class="mt-2">WritingDen</p>
+            </a>
+
+            <div class="flex gap-6 text-sm text-gray-800">
+                <a href="support.html" class="underline font-semibold">Support & Contact</a>
+                <a href="privacy.html" class="hover:underline">Privacy</a>
+            </div>
+
+        </nav>
+        <div class="mx-auto w-full px-6 py-1.5 text-sm text-center flex gap-5 justify-center bg-gray-200 ">
+            <a href="#fileSetting" class="hover:underline">File Setting</a>
+            <a href="#elements" class="hover:underline">Elements</a>
+            <a href="#content" class="hover:underline">Element Content</a>
+        
+            <a href="#trash" class="hover:underline">Trash</a>
+            <a href="#contact" class="hover:underline">Contact</a>
+        
+        </div>
+    </header>
+
+    <main>
+      
+
+        <section class=" bg-white py-10">
+
+                <div class="grid grid-cols-1 gap-5 px-8">
+                    <article id = "fileSetting" class="border border-gray-200 bg-gray-50 p-7">
+                        <h3 class="text-lg font-semibold">File Setting</h3>
+                        <p class="mt-3 leading-7 text-gray-600">
+Each WritingDen file has its own settings. (e.g. Changing a WritingDen file’s font size will not affect another file.)
+                        </p>
+
+                    </article>
+                    <article id="elements" class="border border-gray-200 bg-gray-50 p-7">
+                        <h3 class="text-lg font-semibold">Elements</h3>
+                        <div class="mt-3 leading-7 text-gray-600">
+                <p >Five elements in a WritingDen file</p>
+                <p >- Author / Contributor</p>
+                <p>- Book</p>
+                <p>- Character</p>
+                <p>- Entity</p>
+                <p>- Image</p>
+                <p>Each element is an independent unit. They all have their own Info, Content, Notes, and you can create links between
+                different elements.
+                If you provide an image when creating a non-image element, then you are creating two elements at one time - the
+                non-image element and an image element for the image you provide.</p>
+
+
+                        </div>
+                    
+                    </article>
+                    <article id="content" class="border border-gray-200 bg-gray-50 p-7">
+                        <h3 class="text-lg font-semibold">Element Content</h3>
+                        <div class="mt-3 leading-7 text-gray-600">
+                            <p class="font-semibold">Folder</p>
+                            <p>You can create as many folders as you like to organize the chapters.</p>
+                            <p class="font-semibold mt-2">*Draft folder</p>
+                            <p>
+                            Each element has a special folder - *Draft. *Draft folder always stays at the content’s bottom. It cannot be deleted and
+                            you cannot assign a label to it. Chapters in the draft folder cannot link to external elements/chapters and they do not
+                            count toward the overall writing goal.</p>
+                            <p class="font-semibold mt-2">Chapter (Rich Text)</p>
+                            <p>Support: Bold, italic, underline. Paragraphs align left, centre, and right.</p>
+                            <p>Not Support: Placing images into the text</p>
+                            <p>***Font family, text size, line height, and kerning are unified across all chapters.***</p>
+                            <p class="font-semibold mt-2">Chapter - Synopsis & Afterword (Plain Text)</p>
+                            <p>Each chapter has its own space for synopsis and afterword that do not fit in the chapter content.</p>
+                            <p class="font-semibold mt-2">New Item’s Naming</p>
+                            <p>Each element can set its unique naming for its folders and chapters. E.g. If your chapters always start with “Chapter”
+                            or “Manuscript,” you can set the naming accordingly.</p>
+                    
+                    
+                        </div>
+                    
+                    </article>
+
+<article id="trash" class="border border-gray-200 bg-gray-50 p-7">
+    <h3 class="text-lg font-semibold">Trash</h3>
+    <div class="mt-3 leading-7 text-gray-600">
+        <p >Trashed items include elements, folders and chapters.
+        
+        Items moved to the Trash will lose all their links - external or internal links. Restoring an item will not restore the
+        links.</p>
+        <p>Items deleted from the Trash will be moved to macOS trash. If you want to locate the items in macOS trash:</p>
+        <p class="font-semibold mt-2">Elements</p>
+        <p>You can find the folders with names “contributor_ContributorName”, “book_BookTitle”, “character_CharacterName”,
+        “entity_EntityName”, “image_ImageName”.
+        If the deleted item is an image element, the original image will be in the macOS trash too. For example,
+        “sampleBackground.png” - with its original name and format.
+</p>
+        <p class="font-semibold mt-2">Folder</p>
+        <p>If the deleted folder contains any chapters, then you can find files like “chapterName.rtf” in macOS trash.</p>
+        <p class="font-semibold mt-2">Chapters</p>
+        <p>You can find files like “chapterName.rtf” in macOS trash.
+</p>
+    </div>
+
+
+</article>
+                    <article id="contact" class="border border-gray-200 bg-gray-50 p-7">
+                        <h3 href="support.html" class="text-lg font-semibold ">Contact</h3>
+
+                        <p class="mt-3 leading-7 text-gray-600">
+                            Need help? Feel free to contact:
+                        </p>
+                        <p class="mt-3 leading-7 text-gray-600">
+                            Email: ayvcs@icloud.com
+                        </p>
+                    </article>
+
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-gray-200 py-4 text-center text-sm mt-auto">
+        <p>© 2026 Mei Yang. All rights reserved.</p>
+    </footer>
+</body>
+
+</html>
