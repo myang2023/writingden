@@ -4,12 +4,29 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>WritingDen — A Cozy Space for Your Stories</title>
+    <title>WritingDen — A Cozy Space For Novelists & Fiction Writers</title>
     <meta name="description"
         content="A native Mac writing app to organize your books, chapters, characters, and ideas.">
 
     <link href="./dist/output.css" rel="stylesheet">
         <link rel="icon" type="image/png" href="./public/images/wd-app-icon.png" />
+
+        <style>
+            .video-container {
+        width: 100%;
+        max-width: 1200px;
+        aspect-ratio: 16 / 9;
+            }
+        
+            .video-container iframe {
+                width: 100%;
+                height: 100%;
+                border: none;
+            }
+            .video-desc{
+                text-align: left;
+            }
+        </style>
 </head>
 
 <body class=" text-gray-800 antialiased min-h-screen flex flex-col"">
@@ -28,7 +45,7 @@
     </header>
 
     <main >
-        <section class="mx-auto max-w-5xl px-6 py-16 text-center bg-gray-50">
+        <section class="mx-auto px-6 py-16 text-center bg-gray-50 w-full">
             <p class="mb-2 text-sm font-semibold uppercase tracking-[0.2em] text-gray-600">
                 Made for Mac
             </p>
@@ -37,33 +54,59 @@
 
             </p>
 
-            <h1 class="text-5xl font-semibold leading-tight tracking-tight sm:text-7xl">
-                A cozy space<br class="hidden sm:block">
-                for your stories.
+            <h1 class="text-5xl leading-tight ">
+                A Cozy Space<br class="hidden sm:block">
+                For Novelists & Fiction Writers
             </h1>
 
         </section>
 
         <section class="border-t border-gray-200 bg-white py-16">
             <div class="mx-auto max-w-6xl px-6">
-                <div class="mx-auto mb-12 max-w-2xl text-center">
+                <div class="mx-auto mb-12 text-center">
                     <h2 class="text-2xl font-semibold tracking-tight sm:text-4xl mb-4">
                         Everything in the den.
                     </h2>
-                    <p class="font-bold text-lg mt-2">
+                    <p class="font-bold text-lg ">
                         Document-Based, Mac Native, Auto-Save, Offline Used, Data Saved Locally
                     
                     </p>
-                    <div class="text-lg">
-                    <p>
-                        Whether your story is long or short, WritingDen is the right place to settle in. Within WritingDen, you can focus on
-                        writing and manage the elements you create. Basically, WritingDen is what you see is what you get.
-                    </p>
+                        <p class="text-lg mb-4">
+                            Within WritingDen, you can
+                            focus on
+                            writing and manage the elements you create. Basically, WritingDen is what you see is what you get.
+                        </p>
+                    <div class="video-container">
+                        <iframe src="https://www.youtube.com/embed/kok0CfPWqhg?rel=0" title="WritingDen Demo" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+                        </iframe>
                     </div>
+                    
+                    <article class="video-desc mt-4 text-lg">
+                        <p class="font-semibold">In this demo, you'll get an overview of WritingDen's features, including:</p>
+                        <p>00:00 File and Element</p>
+                        <p>03:42 Element Attributes - lock/open, finished/tbc, main character, profile image</p>
+                        <p>06:54 Element Info - profile image, description, names, book subtitle</p>
+                        <p>09:49 Element Content - chapter, folder, table of content</p>
+                        <p>13:03 Element Content - import and export</p>
+                        <p>16:57 Chapter Editor - text format, synopsis, afterword, writing goal, page background, page margin</p>
+                        <p>21:03 Preview - sort in modified/created date etc., highlight label</p>
+                        <p>23:20 Find and Replace in Notes, Chapter and Preview</p>
+                        <p>26:09 Internal Linked Chapters</p>
+                        <p>28:11 Linked Elements - create new or choose existed elements, relationship between elements</p>
+                        <p>34:23 Linked Element Details - info, linked chapters</p>
+                        <p>39:55 Customization - dark/light mode, background image, font, date format</p>
+                        <p>43:33 Label, Link, Book Genre</p>
+                        <p>47:43 Trash - move to trash, restore, delete permanently</p>
+                    </article>
+
+
+                    
                 </div>
 
                 <div class="grid gap-6 sm:grid-cols-2 ">
-                  
+
 
                     <article class="border border-gray-200 bg-gray-50 p-7">
                         <a href="support.html" class="text-lg font-semibold hover:underline">Support & Contact</a>
